@@ -1,0 +1,86 @@
+{
+  "project_info": {
+    "project_number": "702477706902",
+    "project_id": "albarq-ae73e",
+    "storage_bucket": "albarq-ae73e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702477706902:android:785ae21ffd1726727044b7",
+        "android_client_info": {
+          "package_name": "com.alshaheen.deliveryrider"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXLPnGFa29VvZrv3aXKjZKKf6get1GbFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702477706902:android:78a256d174de82d17044b7",
+        "android_client_info": {
+          "package_name": "com.alshaheen.deliveryuser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXLPnGFa29VvZrv3aXKjZKKf6get1GbFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702477706902:android:c4d45662085718ea7044b7",
+        "android_client_info": {
+          "package_name": "com.alshaheen.restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXLPnGFa29VvZrv3aXKjZKKf6get1GbFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702477706902:android:053b5e5471926e0a7044b7",
+        "android_client_info": {
+          "package_name": "tayasmart.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXLPnGFa29VvZrv3aXKjZKKf6get1GbFI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
